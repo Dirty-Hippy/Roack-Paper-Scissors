@@ -1,0 +1,22 @@
+body{
+    display:flex;
+    flex-direction:column;
+}
+.selection{
+    display:flex;
+    flex-direction:row;
+}
+.selection img{
+    cursor:pointer;
+}
+.selection img:hover{
+    width:120px;
+    height:120px;
+}
+img{
+    width:100px;
+    height:100px;
+}
+.compSelection img{
+    display:none;
+}
