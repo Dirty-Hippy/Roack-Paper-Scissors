@@ -1,6 +1,9 @@
 body{
     display:flex;
     flex-direction:column;
+    align-items:center;
+    align-content:center;
+    /* justify-content:center; */
 }
 .selection{
     display:flex;
@@ -8,6 +11,7 @@ body{
 }
 .selection img{
     cursor:pointer;
+    margin:10px;
 }
 .selection img:hover{
     width:120px;
